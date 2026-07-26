@@ -16,9 +16,9 @@ Small, focused tools built to solve real workflow problems—clear interfaces, l
 
 A beginner-friendly YouTube video, audio, and playlist archiver for content you own or have permission to save. VoxVault processes long playlists sequentially, survives restarts, reports honest download and FFmpeg activity, prevents duplicates, and supports MP4, MKV, WebM, MP3, M4A, Opus, and WAV output.
 
-Current release: **v2.2.1**
+Current release: **v2.2.2**
 
-[Repository](https://github.com/ejcorey/VoxVaultMP3) · [Release notes](https://github.com/ejcorey/VoxVaultMP3/releases/tag/v2.2.1) · [Download Standalone EXE](https://github.com/ejcorey/VoxVaultMP3/releases/download/v2.2.1/VoxVaultMedia-Standalone.exe) · [Download Lite EXE](https://github.com/ejcorey/VoxVaultMP3/releases/download/v2.2.1/VoxVaultMedia-Lite.exe)
+[Repository](https://github.com/ejcorey/VoxVaultMP3) · [Release notes](https://github.com/ejcorey/VoxVaultMP3/releases/tag/v2.2.2) · [Download Standalone EXE](https://github.com/ejcorey/VoxVaultMP3/releases/download/v2.2.2/VoxVaultMedia-Standalone.exe) · [Download Lite EXE](https://github.com/ejcorey/VoxVaultMP3/releases/download/v2.2.2/VoxVaultMedia-Lite.exe)
 
 > The Standalone edition includes the .NET runtime. The smaller Lite edition requires the .NET 8 Desktop Runtime.
 
